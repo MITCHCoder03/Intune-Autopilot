@@ -1,0 +1,14 @@
+{
+  "displayName": "Sample Compliance Policy - Windows",
+  "platform": "windows10AndLater",
+  "rules": [
+    {
+      "type": "requirePassword",
+      "minLength": 8
+    },
+    {
+      "type": "requireEncryption",
+      "state": true
+    }
+  ]
+}

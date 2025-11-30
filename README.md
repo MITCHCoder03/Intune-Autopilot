@@ -1,0 +1,3 @@
+# Intune-Autopilot
+
+Contains Autopilot enrollment template, sample compliance JSON, and guidance for Autopilot workflows.
